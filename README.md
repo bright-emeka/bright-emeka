@@ -564,6 +564,6 @@ Observe → Understand → Design → Build → Test → Deploy → Monitor → 
 
 <p align="center">
 
-### "Don't just write code. Engineer systems."
+### "I Don't just write code, I Engineer systems"
 
 </p>
